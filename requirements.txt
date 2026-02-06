@@ -1,0 +1,10 @@
+# Development dependencies
+-r infrastructure/requirements.txt
+-r lambda/requirements.txt
+-r tests/requirements.txt
+
+# Code quality
+flake8>=6.1.0
+bandit>=1.7.5
+pylint>=3.0.0
+black>=23.0.0
