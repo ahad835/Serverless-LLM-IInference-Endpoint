@@ -495,12 +495,10 @@ This project is for assessment purposes. Modify as needed for your use case.
 - [Lambda Best Practices](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html)
 - [API Gateway Pricing](https://aws.amazon.com/api-gateway/pricing/)
 
-## 📧 Support
 
-For issues or questions about this implementation, please open a GitHub issue.
 
 ---
 
 **Built with**: AWS CDK, Python 3.11, Amazon Bedrock (Claude 3 Haiku)  
 **Deployment**: GitHub Actions CI/CD  
-**Infrastructure**: 100% Infrastructure as Code
+**Infrastructure**: Used Infrastructure as Code
